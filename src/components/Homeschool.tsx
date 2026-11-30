@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ClipboardList, MessageCircleQuestion, ListChecks, ShieldCheck, Sparkles, ArrowRight } from 'lucide-react';
+import { APP_URL } from '../config';
 
 // Event the contact form listens for, so "Join the founding family beta" opens the form
 // with the homeschool inquiry type already selected.
@@ -177,19 +178,27 @@ export default function Homeschool() {
         </div>
 
         <div className="space-y-3">
+          {/* NEEDS MARK'S SIGN-OFF before live mode. */}
           <p className="text-ink/70">
-            The homeschool beta is open to students 13 and up. Join the founding family beta and we'll help you get
-            your family set up.
+            [NEEDS MARK'S SIGN-OFF] The homeschool beta is open to students 13 and up. You pay first, then we email you
+            a link to create your account and add your students.
           </p>
           <a
-            href="#contact"
-            onClick={selectHomeschoolInquiry}
+            href={`${APP_URL}/buy`}
             className="inline-flex items-center gap-2 px-8 py-3 bg-accent text-paper rounded-xl font-medium text-sm hover:scale-105 transition-transform duration-300 shadow-xl shadow-accent/10"
           >
-            Join the founding family beta <ArrowRight className="w-4 h-4" />
+            [NEEDS MARK'S SIGN-OFF] Pay and set up your family <ArrowRight className="w-4 h-4" />
           </a>
           <p className="text-sm text-ink/50">
-            Or email{' '}
+            [NEEDS MARK'S SIGN-OFF] You will pay first, then get an email to create your account and add your students.
+            Students are 13 and older.
+          </p>
+          <p className="text-ink/70 pt-2">
+            Questions first?{' '}
+            <a href="#contact" onClick={selectHomeschoolInquiry} className="underline underline-offset-4 hover:text-ink">
+              Join the founding family beta
+            </a>
+            {' '}and we'll help you get set up, or email{' '}
             <a
               href="mailto:hello@arwrightlearning.com"
               className="underline underline-offset-4 hover:text-ink transition-colors"

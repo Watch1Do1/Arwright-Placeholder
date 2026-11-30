@@ -59,6 +59,9 @@ This section applies to homeschool families. Schools are billed under their own 
 
 **6.1 Yearly plan, per family.** Arwright for families is billed once a year, per family, for up to 12 students. Prices are in U.S. dollars, plus any applicable tax. We collect your billing address to work out tax.
 
+<!-- NEEDS MARK'S SIGN-OFF before live mode. -->
+**[NEEDS MARK'S SIGN-OFF]** You can pay from our website before you have an App account. After you pay, we email a link so you can create your account and add your students. We don't collect student names or dates of birth until you set up the family.
+
 **6.2 Prices.** Yearly totals by number of students:
 
 | Students | Regular price | Founding price |
