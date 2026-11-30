@@ -78,7 +78,13 @@ This section applies to homeschool families. Schools are billed under their own 
 
 **6.7 Unpaid renewals (homeschool families).** If a renewal invoice isn't paid when your year ends, you get a **14-day grace period**. After that, the AI coach, writing prompts, quizzes, submitting papers, and adding or joining students pause until you pay. Your students can still open, write, save, and download their work, and nothing is deleted because a payment is late. If an account stays unpaid, we keep its data for 12 months after the grace period ends and email the parent 30 days before deleting it, as described in our Privacy Policy.
 
-**6.8 Refunds.** If you ask within **30 days of paying any invoice**, we'll refund that payment in full. Just email hello@arwrightlearning.com. When we issue a refund, the plan pauses the same way as an unpaid renewal (see 6.7): the AI coach, writing prompts, quizzes, submitting papers, and adding or joining students pause. Your students can still open, write, save, and download their work. Your papers aren't deleted because of a refund; they're kept and deleted on the schedule in our Privacy Policy. After 30 days, payments aren't refundable, but you keep access through the end of the year you paid for.
+**6.8 Refunds.** If you ask within **30 days of paying any invoice**, we'll refund that payment in full. Just email hello@arwrightlearning.com. What happens next depends on the payment:
+
+- **Yearly plan payment.** The plan pauses the same way as an unpaid renewal (see 6.7): the AI coach, writing prompts, quizzes, submitting papers, and adding or joining students pause. Your students can still open, write, save, and download their work.
+- **Payment for added students.** We remove those added seats as described in 6.6, and your plan stays active. Students who already joined keep their accounts and work, but no new students can join beyond your remaining seats.
+- **Before you finish setup.** See 6.1.
+
+If we give a partial refund, your access doesn't change. Your papers aren't deleted because of a refund; they're kept and deleted on the schedule in our Privacy Policy. After 30 days, payments aren't refundable, but you keep access through the end of the year you paid for.
 
 **6.9 Stopping.** To stop, simply don't pay your next invoice, or email hello@arwrightlearning.com.
 
