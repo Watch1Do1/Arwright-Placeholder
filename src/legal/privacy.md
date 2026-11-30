@@ -174,6 +174,7 @@ If an adult student asks us to delete their own writing, we will do it, even if 
 | **Accounts that never join a school, class, or family** | Deleted after 7 days |
 | **Unsubmitted drafts saved in your browser** | Deleted from your browser after 7 days |
 | **Billing and tax records** | 7 years |
+| **Paid but setup not finished** | Your email and setup record are kept until the end of the paid plan year so you can still finish setup, then deleted. Billing records are kept for 7 years. |
 | **Survey answers and quote permissions** | 2 years (a parent can withdraw quote permission at any time for future use) |
 | **Support messages and Site contact-form messages** | 2 years |
 | **Server logs** | 90 days |

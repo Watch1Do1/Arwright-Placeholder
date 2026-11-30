@@ -178,9 +178,8 @@ export default function Homeschool() {
         </div>
 
         <div className="space-y-3">
-          {/* NEEDS MARK'S SIGN-OFF before live mode. */}
           <p className="text-ink/70">
-            [NEEDS MARK'S SIGN-OFF] The homeschool beta is open to students 13 and up. You pay first, then we email you
+            The homeschool beta is open to students 13 and up. You pay first, then we email you
             a link to create your account and add your students.
           </p>
           <a
