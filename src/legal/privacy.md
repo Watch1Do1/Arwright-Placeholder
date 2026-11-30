@@ -1,6 +1,6 @@
 # Arwright Privacy Policy
 
-**Effective date and last updated:** November 19, 2026
+**Effective date and last updated:** [PLACEHOLDER — set this date on the day these pages are published]
 
 Arwright, LLC ("Arwright," "we," "us") is a Wyoming limited liability company (Wyoming filing ID 2026-001974171), operated from Colorado. This policy explains what we collect when you use the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site at arwright-placeholder.vercel.app (the "Site"), why we collect it, who we share it with, and the choices you have.
 
@@ -45,7 +45,7 @@ We collect only what we need to run the writing coach, support teachers and pare
 | **Teacher and parent comments** | Teachers, parents | To give students feedback on their writing |
 | **Profile photo link** | Teachers, parents, and administrators who sign in with Google or Microsoft | We store the web link to the profile photo your Google or Microsoft account provides. We don't store profile photos for student accounts |
 | **Image links typed by teachers** (for example, a class avatar) | Teachers | To show the image in the class. Teachers type a web address; nobody uploads files |
-| **Billing details:** parent's name, email, billing address, invoice and payment records | Homeschool parents | To send invoices, take payment, and work out any sales tax. Our payment processor, Stripe, handles card details; we never store full card numbers. <!-- NEEDS MARK'S SIGN-OFF --> A parent may pay before creating an App account; we then email a setup link to the address used at checkout. We don't collect student names or dates of birth until the parent sets up the family. |
+| **Billing details:** parent's name, email, billing address, invoice and payment records | Homeschool parents | To send invoices, take payment, and work out any sales tax. Our payment processor, Stripe, handles card details; we never store full card numbers. If you pay before creating an account, we use your email to send a one-time setup link and to match your payment to your family account. |
 | **Survey answers and quote permissions** | Homeschool parents who choose to take part | To improve Arwright and, only with written permission, quote a parent's feedback |
 | **Messages you send us,** including the Site's contact form (name, email, school, your message, and for homeschool inquiries the number and ages of your students) | Anyone who contacts us | To answer you and keep a record of our conversation |
 | **Basic technical data:** IP address, browser and device type, and server logs our hosting providers keep automatically | Everyone | To run, secure, and fix the App and Site |
@@ -113,7 +113,7 @@ We share information only in these ways:
 | **Stripe** | Invoices, payments, and tax for homeschool families, using the parent's billing address |
 | **Supabase** | Stores messages sent through the Site's contact form |
 | **Zoho Mail** (Zoho Corporation) | Hosts our hello@arwrightlearning.com mailbox and delivers Site contact-form messages and the emails you send us |
-| **Resend** <!-- NEEDS MARK'S SIGN-OFF --> | Sends the family setup email after a parent pays, and may send related billing setup reminders, when that service is configured. Sign-in and verification emails still come from Firebase; invoices and receipts still come from Stripe |
+| **Resend** | Sends account emails, such as your one-time setup link, using the parent's email address. It never receives student information. |
 | **Google and Microsoft** | Sign-in, if you choose "Sign in with Google" or "Sign in with Microsoft" |
 | **Have I Been Pwned** | Leaked-password check at sign-up (only a 5-character hash prefix is sent; see Section 3) |
 

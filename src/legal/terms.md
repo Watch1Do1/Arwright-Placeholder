@@ -1,6 +1,6 @@
 # Arwright Terms of Service
 
-**Effective date:** November 19, 2026
+**Effective date:** [PLACEHOLDER — set this date on the day these pages are published]
 
 These Terms are an agreement between you and Arwright, LLC ("Arwright," "we," "us"), a Wyoming limited liability company (Wyoming filing ID 2026-001974171). They cover the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site (together, the "Service"). By creating an account, joining a family or class, or paying an invoice, you agree to these Terms and our [Privacy Policy](/privacy).
 
@@ -57,10 +57,7 @@ Arwright's software, design, and coaching content belong to Arwright. You may us
 
 This section applies to homeschool families. Schools are billed under their own agreement.
 
-**6.1 Yearly plan, per family.** Arwright for families is billed once a year, per family, for up to 12 students. Prices are in U.S. dollars, plus any applicable tax. We collect your billing address to work out tax.
-
-<!-- NEEDS MARK'S SIGN-OFF before live mode. -->
-**[NEEDS MARK'S SIGN-OFF]** You can pay from our website before you have an App account. After you pay, we email a link so you can create your account and add your students. We don't collect student names or dates of birth until you set up the family.
+**6.1 Yearly plan, per family.** Arwright for families is billed once a year, per family, for up to 12 students. Prices are in U.S. dollars, plus any applicable tax. We collect your billing address to work out tax. You can pay before you create your App account. After you pay, we email a one-time setup link that works for 14 days. If it expires, you can request a new one or email hello@arwrightlearning.com. If you ask for a refund before you finish setup, we refund that payment in full, cancel the setup link, and release any founding-family spot.
 
 **6.2 Prices.** Yearly totals by number of students:
 

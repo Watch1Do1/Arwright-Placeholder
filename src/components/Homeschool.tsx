@@ -187,10 +187,10 @@ export default function Homeschool() {
             href={`${APP_URL}/buy`}
             className="inline-flex items-center gap-2 px-8 py-3 bg-accent text-paper rounded-xl font-medium text-sm hover:scale-105 transition-transform duration-300 shadow-xl shadow-accent/10"
           >
-            [NEEDS MARK'S SIGN-OFF] Pay and set up your family <ArrowRight className="w-4 h-4" />
+            Pay and set up your family <ArrowRight className="w-4 h-4" />
           </a>
           <p className="text-sm text-ink/50">
-            [NEEDS MARK'S SIGN-OFF] You will pay first, then get an email to create your account and add your students.
+            You will pay first, then get an email to create your account and add your students.
             Students are 13 and older.
           </p>
           <p className="text-ink/70 pt-2">
