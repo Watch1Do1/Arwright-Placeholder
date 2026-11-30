@@ -1,6 +1,6 @@
 # Arwright Terms of Service
 
-**Effective date:** [PLACEHOLDER — set this date on the day these pages are published]
+**Effective date:** November 30, 2026
 
 These Terms are an agreement between you and Arwright, LLC ("Arwright," "we," "us"), a Wyoming limited liability company (Wyoming filing ID 2026-001974171). They cover the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site (together, the "Service"). By creating an account, joining a family or class, or paying an invoice, you agree to these Terms and our [Privacy Policy](/privacy).
 

@@ -1,6 +1,6 @@
 # Arwright Privacy Policy
 
-**Effective date and last updated:** [PLACEHOLDER — set this date on the day these pages are published]
+**Effective date and last updated:** November 30, 2026
 
 Arwright, LLC ("Arwright," "we," "us") is a Wyoming limited liability company (Wyoming filing ID 2026-001974171), operated from Colorado. This policy explains what we collect when you use the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site at arwright-placeholder.vercel.app (the "Site"), why we collect it, who we share it with, and the choices you have.
 
