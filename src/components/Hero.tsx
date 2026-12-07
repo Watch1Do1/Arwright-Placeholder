@@ -23,20 +23,28 @@ export default function Hero() {
           <span className="inline-block px-4 py-1.5 mb-6 text-[10px] uppercase tracking-[0.2em] font-medium border border-accent/20 rounded-full text-accent">
             Evolution of Writing
           </span>
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter leading-[0.9] text-ink">
-            Writing with <br />
-            <span className="italic text-accent">Process Transparency</span>
+          <h1 className="font-serif text-[2.35rem] leading-[1.05] sm:text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter md:leading-[0.95] text-ink">
+            Write freely.
+            <br />
+            Learn deeply.
+            <br />
+            <span className="italic text-accent">Let your thinking show.</span>
           </h1>
         </motion.div>
 
-        <motion.p 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="max-w-2xl mx-auto text-lg md:text-xl text-ink/70 font-serif leading-relaxed"
+          className="max-w-2xl mx-auto space-y-4"
         >
-          <span className="text-ink">See the thinking behind the writing, not just the final product.</span> Students learn to write with an AI coach that guides their thinking without writing their essays for them. Teachers can see how each piece develops, from revisions to reflection, so they can better understand the work behind the words.
-        </motion.p>
+          <p className="text-lg md:text-xl text-ink/70 font-serif leading-relaxed">
+            Arwright is an AI writing coach that asks questions instead of writing for the student. Teachers and parents can see how each piece came together, draft by draft.
+          </p>
+          <p className="text-base md:text-lg text-ink/60 font-serif leading-relaxed">
+            Give students the freedom to write at home, with a clear view of how they got there.
+          </p>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
