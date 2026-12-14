@@ -6,6 +6,12 @@ import { APP_URL } from '../config';
 // sign-in methods, which list every option the app offers (matching Mark's approved email).
 export const GUEST_PASS_URL = `${APP_URL}/?guest=1`;
 
+// The holiday event ends at 11:59 PM Mountain Time on January 4, 2027 (= January 5, 2027, 00:00 MT
+// = 07:00 UTC). From then on the card renders nothing, and its #holiday anchor goes away with it.
+// Same instant as GUEST_PASS_END_MS in the app (lib/guestPass.ts).
+export const HOLIDAY_EVENT_END_MS = 1799132400000;
+export const holidayEventEnded = (now: number = Date.now()) => now >= HOLIDAY_EVENT_END_MS;
+
 const PROMPT_IDEAS = [
   'A letter to your grandparents or family',
   'A holiday story',
@@ -18,6 +24,7 @@ const PROMPT_IDEAS = [
 ];
 
 export default function HolidayEvent() {
+  if (holidayEventEnded()) return null;
   return (
     <motion.section
       id="holiday"
