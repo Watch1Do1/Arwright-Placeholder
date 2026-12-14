@@ -1,6 +1,6 @@
 # Arwright Privacy Policy
 
-**Effective date and last updated:** November 30, 2026
+**Effective date and last updated:** December 14, 2026
 
 Arwright, LLC ("Arwright," "we," "us") is a Wyoming limited liability company (Wyoming filing ID 2026-001974171), operated from Colorado. This policy explains what we collect when you use the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site at arwright-placeholder.vercel.app (the "Site"), why we collect it, who we share it with, and the choices you have.
 
@@ -163,6 +163,18 @@ When a parent signs up a homeschool family:
 
 If an adult student asks us to delete their own writing, we will do it, even if the parent would prefer we keep it. We'll email the parent before we delete it.
 
+### Free holiday guest pass
+
+Guest passes work like family accounts, with these differences:
+
+- **What we collect.** The parent's email, and a record of the parent's agreement and U.S.-residence confirmation. For each student: their first name, date of birth (to confirm they're 13 to 17), the email they sign in with (and, if they sign in with Google or Microsoft, the display name on that account; we don't keep profile photos), and the writing and activity they create in the App. If you answer the feedback questions, we also keep your answers.
+- **AI coach.** Writing is handled the same way as all student writing (Section 4), including the providers we use and how long they keep it.
+- **Short-lived accounts.** All guest-pass writing, student accounts (including their sign-in email and first name), and the parent's guest login are deleted after the pass ends at 11:59 PM Mountain Time on January 4, 2027. A student can download a finished paper as a PDF anytime before then. If a student or parent closes a guest account early, we delete its writing at that point, not on January 4. We'll email the parent a reminder a few days before the pass ends. Deleted data drops out of our database backups within 35 days, and our AI providers delete coach conversations within 30 days, except as described in Section 4.
+- **Joining a paid plan.** If the family joins a paid plan before the pass ends, the students' accounts and writing carry over and aren't deleted.
+- **What we keep afterward.** The parent's email and agreement record, for 12 months after the pass ends, so we can show consent and answer questions, then we delete them. Feedback answers stay with no student writing attached, and without your name unless you gave quote permission. We delete them within 12 months.
+- **Email.** We email parents only about the pass (access, the end-date reminder, and the feedback questions). We send marketing email only if the parent opts in, and every marketing email has an unsubscribe link.
+- **No ads or selling.** We don't sell guest-pass data, use it for targeted advertising, or use student writing to train AI models.
+
 ## 8. How long we keep information
 
 | Information | How long we keep it |
@@ -180,6 +192,8 @@ If an adult student asks us to delete their own writing, we will do it, even if 
 | **Server logs** | 90 days |
 | **Backups** | Deleted data drops out of our backups within 35 days after deletion |
 | **AI providers** | See Section 4 |
+| **Guest pass (writing, student accounts, and parent login)** | Deleted after the pass ends (11:59 PM MT, January 4, 2027), or sooner if the account is closed early. Kept if the family joins a paid plan before then |
+| **Guest pass (parent email, agreement record, feedback)** | Deleted within 12 months after the pass ends. Feedback is kept without student writing, and without names unless you gave quote permission |
 
 We may keep information longer only if the law requires it.
 

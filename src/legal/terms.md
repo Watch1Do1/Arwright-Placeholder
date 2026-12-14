@@ -1,6 +1,6 @@
 # Arwright Terms of Service
 
-**Effective date:** November 30, 2026
+**Effective date:** December 14, 2026
 
 These Terms are an agreement between you and Arwright, LLC ("Arwright," "we," "us"), a Wyoming limited liability company (Wyoming filing ID 2026-001974171). They cover the Arwright writing coach at app.arwrightlearning.com (the "App") and our information site (together, the "Service"). By creating an account, joining a family or class, or paying an invoice, you agree to these Terms and our [Privacy Policy](/privacy).
 
@@ -89,6 +89,16 @@ If we give a partial refund, your access doesn't change. Your papers aren't dele
 **6.9 Stopping.** To stop, simply don't pay your next invoice, or email hello@arwrightlearning.com.
 
 **6.10 Surveys and quotes.** Founding families may be invited to take a few short surveys. Surveys are optional and have no effect on your price. We'll quote a parent's feedback only with that parent's written permission, by first name or anonymously as the parent chooses, and we'll label it as coming from a founding family that receives discounted pricing. Quotes come from parents only, never from students.
+
+### 6A. Free holiday guest pass
+
+- **What it is.** From December 18, 2026 through 11:59 PM Mountain Time on January 4, 2027, a parent or legal guardian can request a free guest pass so their students ages 13 to 17 can use the Arwright writing coach.
+- **Who can request it.** The parent must be 18 or older and in the United States, and must agree to these Terms and our Privacy Policy when requesting the pass. Section 2 and the rest of these Terms apply to guest passes, except Section 6 (plans, billing, and refunds).
+- **It's free, and it stays free.** We never ask for a card, and a guest pass never turns into a paid plan or a charge. If you later want a paid plan, you sign up for it separately.
+- **No contest.** There's nothing to submit, no judging, and no prizes.
+- **When it ends.** The pass ends at 11:59 PM Mountain Time on January 4, 2027. After that, guest accounts can't be used and their writing is deleted (see our Privacy Policy). Download any writing you want to keep before then. If you join a paid plan before the pass ends, your students' accounts and writing carry over.
+- **Feedback.** After the event we may ask a few optional questions. Answering is up to you and doesn't affect the pass. We quote feedback only from parents who give separate written permission, and never from students.
+- **Beta.** Guest passes are part of our beta (Section 7). We may end the event early if we have to, and we'll email parents if we do.
 
 ## 7. Beta service
 
