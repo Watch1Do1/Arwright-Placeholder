@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { ClipboardList, MessageCircleQuestion, ListChecks, ShieldCheck, Sparkles, ArrowRight } from 'lucide-react';
 import { APP_URL } from '../config';
+import HolidayEvent from './HolidayEvent';
 
 // Event the contact form listens for, so "Join the founding family beta" opens the form
 // with the homeschool inquiry type already selected.
@@ -77,6 +78,8 @@ export default function Homeschool() {
           <span className="font-medium text-ink">How it works:</span> You create a family account, add each student (13
           and up), and set up classes. Each student signs up with their own email and joins using your family code.
         </p>
+
+        <HolidayEvent />
 
         <div className="grid sm:grid-cols-2 gap-8">
           {benefits.map((benefit) => (
