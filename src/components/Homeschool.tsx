@@ -76,7 +76,8 @@ export default function Homeschool() {
         </p>
         <p className="text-ink/70 leading-relaxed">
           <span className="font-medium text-ink">How it works:</span> You create a family account, add each student (13
-          and up), and set up classes. Each student signs up with their own email and joins using your family code.
+          and up), and set up classes. Each student signs in with their own email, then verifies it. They can use
+          Google or an email sign-in link. They join using your family code.
         </p>
 
         <p>
