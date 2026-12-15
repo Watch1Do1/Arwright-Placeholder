@@ -25,6 +25,35 @@
     <meta name="twitter:image" content="https://arwrightlearning.com/og-image.png" />
     <meta name="twitter:image:alt" content="Arwright: Authentic Writing in the Age of AI" />
 
+    <link rel="canonical" href="https://arwrightlearning.com/" />
+
+    <!-- Structured data: who makes Arwright and what it is. Facts match the site footer and meta description. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://arwrightlearning.com/#organization",
+          "name": "Arwright",
+          "legalName": "Arwright, LLC",
+          "url": "https://arwrightlearning.com/",
+          "logo": "https://arwrightlearning.com/logo.PNG",
+          "email": "hello@arwrightlearning.com"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Arwright",
+          "url": "https://arwrightlearning.com/",
+          "description": "Arwright helps high schools teach responsible AI use and see the thinking behind student writing.",
+          "applicationCategory": "EducationalApplication",
+          "operatingSystem": "Web",
+          "publisher": { "@id": "https://arwrightlearning.com/#organization" }
+        }
+      ]
+    }
+    </script>
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/logo.PNG" />
   </head>
