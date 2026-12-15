@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ClipboardList, MessageCircleQuestion, ListChecks, ShieldCheck, Sparkles, ArrowRight } from 'lucide-react';
+import { ClipboardList, MessageCircleQuestion, ListChecks, ShieldCheck, Sparkles, ArrowRight, Download } from 'lucide-react';
 import { APP_URL } from '../config';
 import HolidayEvent from './HolidayEvent';
 
@@ -77,6 +77,18 @@ export default function Homeschool() {
         <p className="text-ink/70 leading-relaxed">
           <span className="font-medium text-ink">How it works:</span> You create a family account, add each student (13
           and up), and set up classes. Each student signs up with their own email and joins using your family code.
+        </p>
+
+        <p>
+          <a
+            href="/arwright-family-guide.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-ink/70 underline underline-offset-4 hover:text-ink transition-colors"
+          >
+            <Download className="w-4 h-4 text-accent" aria-hidden="true" />
+            Download the Homeschool Guide (PDF)
+          </a>
         </p>
 
         <HolidayEvent />
