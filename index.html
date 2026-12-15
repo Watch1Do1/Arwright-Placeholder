@@ -54,11 +54,60 @@
     }
     </script>
 
+    <!-- Hide the static fallback text in #root when JavaScript runs, so visitors never see it flash
+         before React renders. Crawlers that don't run JavaScript still get the text in the HTML. -->
+    <script>document.documentElement.className += ' js';</script>
+    <style>.js #root > .seo-fallback { display: none; }</style>
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="/logo.PNG" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--
+      Static homepage text for crawlers that do not run JavaScript. React replaces it when the app loads.
+      Keep it in sync with src/components/Hero.tsx, Features.tsx and Homeschool.tsx. Do not add time-limited
+      content here (for example event cards), because this text cannot hide itself.
+    --><div class="seo-fallback" style="max-width:48rem;margin:0 auto;padding:2rem 1.5rem;font-family:Georgia,serif;line-height:1.6;color:#1a1a1a">
+      <h1>Write freely. Learn deeply. Let your thinking show.</h1>
+      <p>Arwright is an AI writing coach that asks questions instead of writing for the student. Teachers and parents can see how each piece came together, draft by draft.</p>
+      <p>Give students the freedom to write at home, with a clear view of how they got there.</p>
+
+      <h2>It is not an AI essay generator. It is a writing environment with process transparency.</h2>
+      <p>Arwright preserves student trust while giving teachers the insight they need to guide authentic literacy development.</p>
+      <ul>
+        <li><strong>Draft Evolution Replay:</strong> Observe how an essay developed over time. Understand student thinking through revision patterns.</li>
+        <li><strong>AI Thinking Partner:</strong> Pedagogical AI help that acts as a writing partner, not a replacement writer. Transparency in every moment.</li>
+        <li><strong>Process Insights:</strong> Meaningful data on time spent, paste events, and revision depth without intrusive surveillance.</li>
+        <li><strong>Privacy-Minded by Design:</strong> For school leaders: a writing-process platform designed for high schools, with clear boundaries around what teachers can see. Teachers see only their own students.</li>
+      </ul>
+
+      <h2>For Students</h2>
+      <p>A calm, focused writing space.</p>
+      <ul>
+        <li><strong>Focus Mode:</strong> A workspace that feels like writing on a page. Students get guidance while developing their own writing, reflect on their process, and see their writing journey over time.</li>
+        <li><strong>Final Submissions:</strong> Turn final drafts into clean, properly formatted PDFs ready for traditional grading.</li>
+      </ul>
+
+      <h2>For Teachers</h2>
+      <p>Insights that guide instruction.</p>
+      <ul>
+        <li><strong>Traditional Grading:</strong> See final submitted work first. Grades stay focused on the output, while insights remain optional supports.</li>
+        <li><strong>Writing Insights:</strong> Understand how a paper developed with a Writing Process Review. Review revisions and the questions students asked the coach, then make informed decisions without relying on an AI detector.</li>
+      </ul>
+
+      <h2>For Families</h2>
+      <p>Built for the parent who is also the writing teacher.</p>
+      <p>Homeschool beta · Students 13+</p>
+      <p>Arwright helps your student write with an AI coach that asks questions instead of writing the paper for them. You act as their teacher: you create assignments with your own rubrics, and you can see their drafting, revision, and AI use.</p>
+      <p><strong>How it works:</strong> You create a family account, add each student (13 and up), and set up classes. Each student signs in with their own email, then verifies it. They can use Google or an email sign-in link. They join using your family code.</p>
+      <p><a href="/arwright-family-guide.pdf">Download the Homeschool Guide (PDF)</a></p>
+      <ul>
+        <li><strong>Your assignments, your rubrics:</strong> Create the assignment and the rubric, then see how the writing developed: drafts, revisions, and the questions they asked the coach.</li>
+        <li><strong>Students do the writing:</strong> The coach asks questions and offers feedback. Students do the writing.</li>
+      </ul>
+
+      <p><a href="/about">About Arwright</a></p>
+    </div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
